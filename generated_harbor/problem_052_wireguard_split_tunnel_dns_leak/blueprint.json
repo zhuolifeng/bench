@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_052_wireguard_split_tunnel_dns_leak",
+  "number": "052",
+  "title": "WireGuard split tunnel DNS leak",
+  "category": "Systems, Networking, And Storage",
+  "category_slug": "systems",
+  "spec": "DNS queries bypass tunnel due to resolv.conf update order. Verifier inspects routes and runs DNS query capture.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

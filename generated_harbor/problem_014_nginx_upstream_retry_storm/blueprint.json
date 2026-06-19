@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_014_nginx_upstream_retry_storm",
+  "number": "014",
+  "title": "Nginx upstream retry storm",
+  "category": "Distributed Services And DevOps",
+  "category_slug": "devops",
+  "spec": "Misconfigured retry policy hides 500s and overloads a failing backend. Fix route policy and health checks. Verifier inspects access logs and response codes.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

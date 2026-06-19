@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_074_rdkit_stereochemistry_preservation",
+  "number": "074",
+  "title": "RDKit stereochemistry preservation",
+  "category": "Scientific And Numerical Computing",
+  "category_slug": "scientific-computing",
+  "spec": "Conversion script strips stereochemistry on round trip. Verifier checks canonical SMILES with stereochemistry.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

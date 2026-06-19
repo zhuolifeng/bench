@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_078_jupyter_nbconvert_hidden_state",
+  "number": "078",
+  "title": "Jupyter nbconvert hidden state",
+  "category": "Scientific And Numerical Computing",
+  "category_slug": "scientific-computing",
+  "spec": "Notebook passes interactively but fails from clean execution. Fix cell ordering and imports. Verifier runs `nbconvert --execute`.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

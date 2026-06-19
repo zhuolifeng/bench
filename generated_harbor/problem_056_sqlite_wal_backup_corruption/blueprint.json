@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_056_sqlite_wal_backup_corruption",
+  "number": "056",
+  "title": "SQLite WAL backup corruption",
+  "category": "Systems, Networking, And Storage",
+  "category_slug": "systems",
+  "spec": "Backup script copies DB without WAL checkpoint. Fix online backup method. Verifier restores backup and runs integrity check.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

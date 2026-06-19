@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_019_rabbitmq_dead_letter_loop",
+  "number": "019",
+  "title": "RabbitMQ dead-letter loop",
+  "category": "Distributed Services And DevOps",
+  "category_slug": "devops",
+  "spec": "Failed messages are endlessly requeued instead of routed to DLQ after max attempts. Verifier publishes poison messages and checks queue depths.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

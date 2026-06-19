@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_008_cuda_optional_extension_fallback",
+  "number": "008",
+  "title": "CUDA optional extension fallback",
+  "category": "Build Systems And Compilers",
+  "category_slug": "software-engineering",
+  "spec": "Python package should use CPU fallback when CUDA is unavailable, but setup imports CUDA at build time. Verifier installs wheel in CPU-only container and runs tests.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

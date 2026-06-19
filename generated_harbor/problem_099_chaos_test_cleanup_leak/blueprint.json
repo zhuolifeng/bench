@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_099_chaos_test_cleanup_leak",
+  "number": "099",
+  "title": "Chaos test cleanup leak",
+  "category": "Observability And Reliability",
+  "category_slug": "observability",
+  "spec": "Fault injection script leaves tc netem rules after failure. Verifier interrupts script and checks network state restored.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

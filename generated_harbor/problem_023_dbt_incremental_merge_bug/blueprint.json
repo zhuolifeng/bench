@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_023_dbt_incremental_merge_bug",
+  "number": "023",
+  "title": "dbt incremental merge bug",
+  "category": "Data Engineering",
+  "category_slug": "data-processing",
+  "spec": "Incremental model drops late-arriving updates with equal timestamps. Fix merge key and ordering. Verifier runs seed, incremental update, and SQL assertions.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

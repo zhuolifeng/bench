@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_009_jni_header_path_portability",
+  "number": "009",
+  "title": "JNI header path portability",
+  "category": "Build Systems And Compilers",
+  "category_slug": "software-engineering",
+  "spec": "Java native extension builds on Debian but fails on Ubuntu due to hardcoded JDK path. Verifier builds with two JDK images.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

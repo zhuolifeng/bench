@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_058_ipv6_dual_stack_bind_regression",
+  "number": "058",
+  "title": "IPv6 dual-stack bind regression",
+  "category": "Systems, Networking, And Storage",
+  "category_slug": "systems",
+  "spec": "Service binds IPv4 only in container, failing IPv6 health checks. Verifier checks both `curl -4` and `curl -6`.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

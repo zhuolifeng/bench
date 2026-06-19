@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_055_fuse_filesystem_inode_instability",
+  "number": "055",
+  "title": "FUSE filesystem inode instability",
+  "category": "Systems, Networking, And Storage",
+  "category_slug": "systems",
+  "spec": "Readdir returns changing inode numbers, breaking `rsync`. Verifier mounts filesystem and runs rsync consistency tests.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

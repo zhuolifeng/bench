@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_097_retry_budget_enforcement",
+  "number": "097",
+  "title": "Retry budget enforcement",
+  "category": "Observability And Reliability",
+  "category_slug": "observability",
+  "spec": "Client retries indefinitely on 429 despite budget settings. Verifier mocks server and counts attempts.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

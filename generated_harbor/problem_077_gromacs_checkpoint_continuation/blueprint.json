@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_077_gromacs_checkpoint_continuation",
+  "number": "077",
+  "title": "GROMACS checkpoint continuation",
+  "category": "Scientific And Numerical Computing",
+  "category_slug": "scientific-computing",
+  "spec": "Restart changes random seed and breaks reproducibility. Verifier compares energy summaries within tolerance.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

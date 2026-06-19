@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_073_bioinformatics_fastq_pairing",
+  "number": "073",
+  "title": "Bioinformatics FASTQ pairing",
+  "category": "Scientific And Numerical Computing",
+  "category_slug": "scientific-computing",
+  "spec": "Pipeline drops reads when filenames contain lane suffixes. Verifier processes sample directory and checks paired counts.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

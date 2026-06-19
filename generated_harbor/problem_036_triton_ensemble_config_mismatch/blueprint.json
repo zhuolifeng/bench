@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_036_triton_ensemble_config_mismatch",
+  "number": "036",
+  "title": "Triton ensemble config mismatch",
+  "category": "Machine Learning And MLOps",
+  "category_slug": "machine-learning",
+  "spec": "Preprocessor output tensor name differs from model input. Verifier starts Triton and sends inference requests.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

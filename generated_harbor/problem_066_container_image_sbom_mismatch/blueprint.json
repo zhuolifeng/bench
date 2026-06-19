@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_066_container_image_sbom_mismatch",
+  "number": "066",
+  "title": "Container image SBOM mismatch",
+  "category": "Security, Compliance, And Forensics",
+  "category_slug": "security",
+  "spec": "Generated SBOM omits packages installed in later layer. Fix generation stage. Verifier compares package manager list to SBOM.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

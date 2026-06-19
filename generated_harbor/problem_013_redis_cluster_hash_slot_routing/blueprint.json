@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_013_redis_cluster_hash_slot_routing",
+  "number": "013",
+  "title": "Redis cluster hash slot routing",
+  "category": "Distributed Services And DevOps",
+  "category_slug": "devops",
+  "spec": "Client hashes keys with braces incorrectly, causing multi-key commands to fail. Verifier runs a three-node cluster and checks atomic updates.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

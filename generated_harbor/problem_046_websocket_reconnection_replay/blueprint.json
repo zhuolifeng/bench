@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_046_websocket_reconnection_replay",
+  "number": "046",
+  "title": "WebSocket reconnection replay",
+  "category": "Web And API Engineering",
+  "category_slug": "software-engineering",
+  "spec": "Client resends acknowledged messages after reconnect. Fix ack tracking. Verifier simulates disconnect and checks server log.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

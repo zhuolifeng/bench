@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_017_systemd_watchdog_false_positive",
+  "number": "017",
+  "title": "Systemd watchdog false positive",
+  "category": "Distributed Services And DevOps",
+  "category_slug": "devops",
+  "spec": "Service sends watchdog notifications before readiness. Fix readiness ordering. Verifier runs under systemd-in-container and checks state transitions.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

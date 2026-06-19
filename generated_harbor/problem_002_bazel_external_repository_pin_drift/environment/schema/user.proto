@@ -1,0 +1,4 @@
+message User {
+  string id = 1;
+  string email = 2;
+}

@@ -1,0 +1,3 @@
+[workspace]
+members = ["serializer", "app"]
+resolver = "2"

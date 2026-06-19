@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_096_health_check_false_readiness",
+  "number": "096",
+  "title": "Health check false readiness",
+  "category": "Observability And Reliability",
+  "category_slug": "observability",
+  "spec": "App reports ready before background index build completes. Verifier polls readiness and sends early requests.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_098_circuit_breaker_state_persistence",
+  "number": "098",
+  "title": "Circuit breaker state persistence",
+  "category": "Observability And Reliability",
+  "category_slug": "observability",
+  "spec": "Breaker remains open after process restart because state file is stale. Verifier simulates restart and recovery.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

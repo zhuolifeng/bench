@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_082_coq_proof_after_api_change",
+  "number": "082",
+  "title": "Coq proof after API change",
+  "category": "Algorithmic And Formal Tasks",
+  "category_slug": "algorithms",
+  "spec": "Library lemma name changed and proof script uses brittle tactics. Fix proof robustly. Verifier runs `coqc`.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

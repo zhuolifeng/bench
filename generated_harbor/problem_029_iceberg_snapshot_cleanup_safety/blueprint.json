@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_029_iceberg_snapshot_cleanup_safety",
+  "number": "029",
+  "title": "Iceberg snapshot cleanup safety",
+  "category": "Data Engineering",
+  "category_slug": "data-processing",
+  "spec": "Cleanup script deletes active manifests after branch rollback. Verifier simulates snapshots and checks retained files.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_062_tls_certificate_chain_repair",
+  "number": "062",
+  "title": "TLS certificate chain repair",
+  "category": "Security, Compliance, And Forensics",
+  "category_slug": "security",
+  "spec": "Server presents leaf and root but misses intermediate. Fix chain bundle and reload. Verifier runs `openssl s_client` and HTTP request.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

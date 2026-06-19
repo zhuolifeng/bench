@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_087_incremental_topological_sort",
+  "number": "087",
+  "title": "Incremental topological sort",
+  "category": "Algorithmic And Formal Tasks",
+  "category_slug": "algorithms",
+  "spec": "Scheduler fails when edge deletion removes a cycle. Verifier mutates graph and checks order validity.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

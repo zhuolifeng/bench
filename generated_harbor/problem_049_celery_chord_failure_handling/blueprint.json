@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_049_celery_chord_failure_handling",
+  "number": "049",
+  "title": "Celery chord failure handling",
+  "category": "Web And API Engineering",
+  "category_slug": "software-engineering",
+  "spec": "Partial failures leave workflow stuck without callback. Fix error callback and result cleanup. Verifier runs mixed success/failure tasks.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

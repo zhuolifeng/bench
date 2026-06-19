@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_004_go_build_tags_and_cgo_split",
+  "number": "004",
+  "title": "Go build tags and CGO split",
+  "category": "Build Systems And Compilers",
+  "category_slug": "software-engineering",
+  "spec": "Linux builds pass, but Alpine builds fail because CGO and build tags select the wrong file. Verifier builds in two Docker stages and runs both binaries.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

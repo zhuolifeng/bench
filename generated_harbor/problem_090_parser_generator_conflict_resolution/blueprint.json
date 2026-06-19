@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_090_parser_generator_conflict_resolution",
+  "number": "090",
+  "title": "Parser generator conflict resolution",
+  "category": "Algorithmic And Formal Tasks",
+  "category_slug": "algorithms",
+  "spec": "Grammar accepts invalid nested expressions due to precedence rule. Verifier runs positive and negative fixtures.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

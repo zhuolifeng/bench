@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_044_node_esm_cjs_package_boundary",
+  "number": "044",
+  "title": "Node ESM/CJS package boundary",
+  "category": "Web And API Engineering",
+  "category_slug": "software-engineering",
+  "spec": "Package works in ts-node but fails after build due to conditional exports. Verifier runs unit tests and installed-package smoke test.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

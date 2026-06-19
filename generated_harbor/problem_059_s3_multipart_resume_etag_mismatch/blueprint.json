@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_059_s3_multipart_resume_etag_mismatch",
+  "number": "059",
+  "title": "S3 multipart resume ETag mismatch",
+  "category": "Systems, Networking, And Storage",
+  "category_slug": "systems",
+  "spec": "Downloader resumes parts but validates composite ETag incorrectly. Verifier uses local S3 mock and corrupts one part.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

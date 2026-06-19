@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_075_netcdf_coordinate_alignment",
+  "number": "075",
+  "title": "NetCDF coordinate alignment",
+  "category": "Scientific And Numerical Computing",
+  "category_slug": "scientific-computing",
+  "spec": "Climate aggregation averages mismatched lat/lon grids. Verifier checks coordinates and aggregate values.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

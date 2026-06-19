@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_053_zfs_snapshot_replication_resume",
+  "number": "053",
+  "title": "ZFS snapshot replication resume",
+  "category": "Systems, Networking, And Storage",
+  "category_slug": "systems",
+  "spec": "Interrupted send resumes from wrong snapshot token. Fix script state handling. Verifier simulates interruption and verifies datasets.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

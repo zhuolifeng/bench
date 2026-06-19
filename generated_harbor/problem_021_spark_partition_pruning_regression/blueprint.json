@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_021_spark_partition_pruning_regression",
+  "number": "021",
+  "title": "Spark partition pruning regression",
+  "category": "Data Engineering",
+  "category_slug": "data-processing",
+  "spec": "Query scans all partitions because date strings are cast late. Fix query and metadata handling. Verifier checks output and physical plan.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

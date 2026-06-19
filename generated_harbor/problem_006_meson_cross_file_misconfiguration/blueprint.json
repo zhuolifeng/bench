@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_006_meson_cross_file_misconfiguration",
+  "number": "006",
+  "title": "Meson cross-file misconfiguration",
+  "category": "Build Systems And Compilers",
+  "category_slug": "software-engineering",
+  "spec": "Cross-compilation for arm64 uses host pkg-config paths. Fix cross file and dependency lookup. Verifier checks compiled ELF architecture and runs emulated smoke tests.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

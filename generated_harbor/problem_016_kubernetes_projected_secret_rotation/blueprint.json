@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_016_kubernetes_projected_secret_rotation",
+  "number": "016",
+  "title": "Kubernetes projected secret rotation",
+  "category": "Distributed Services And DevOps",
+  "category_slug": "devops",
+  "spec": "App reads a secret once and ignores mounted file updates. Fix reload behavior. Verifier updates the secret file and checks live requests.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

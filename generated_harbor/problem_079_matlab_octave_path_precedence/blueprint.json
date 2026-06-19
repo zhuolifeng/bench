@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_079_matlab_octave_path_precedence",
+  "number": "079",
+  "title": "MATLAB/Octave path precedence",
+  "category": "Scientific And Numerical Computing",
+  "category_slug": "scientific-computing",
+  "spec": "Script loads stale helper from parent directory. Fix path setup. Verifier runs in clean and nested working dirs.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

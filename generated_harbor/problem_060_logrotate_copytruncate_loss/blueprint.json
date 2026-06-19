@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_060_logrotate_copytruncate_loss",
+  "number": "060",
+  "title": "Logrotate copytruncate loss",
+  "category": "Systems, Networking, And Storage",
+  "category_slug": "systems",
+  "spec": "High-volume writer loses lines during rotation. Fix rotation strategy or reopen signal. Verifier writes numbered logs and checks continuity.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

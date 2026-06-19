@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_043_rails_activerecord_n_1_hidden_timeout",
+  "number": "043",
+  "title": "Rails ActiveRecord N+1 hidden timeout",
+  "category": "Web And API Engineering",
+  "category_slug": "software-engineering",
+  "spec": "Endpoint passes small tests but times out on realistic fixtures. Fix eager loading. Verifier checks query count and response JSON.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_033_onnx_dynamic_axes_bug",
+  "number": "033",
+  "title": "ONNX dynamic axes bug",
+  "category": "Machine Learning And MLOps",
+  "category_slug": "machine-learning",
+  "spec": "Exported model works for batch size 1 but fails for longer sequences. Verifier exports and runs ONNX Runtime on three shapes.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

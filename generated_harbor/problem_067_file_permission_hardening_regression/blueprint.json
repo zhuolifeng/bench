@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_067_file_permission_hardening_regression",
+  "number": "067",
+  "title": "File permission hardening regression",
+  "category": "Security, Compliance, And Forensics",
+  "category_slug": "security",
+  "spec": "Setup script grants group write on private key directory. Verifier checks mode bits and service startup.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

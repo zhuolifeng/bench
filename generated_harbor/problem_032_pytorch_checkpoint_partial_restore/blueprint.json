@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_032_pytorch_checkpoint_partial_restore",
+  "number": "032",
+  "title": "PyTorch checkpoint partial restore",
+  "category": "Machine Learning And MLOps",
+  "category_slug": "machine-learning",
+  "spec": "Model loads without error but misses adapter weights due to prefix mismatch. Verifier checks parameter hashes and inference output.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

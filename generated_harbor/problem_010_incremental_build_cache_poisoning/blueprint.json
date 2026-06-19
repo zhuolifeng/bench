@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_010_incremental_build_cache_poisoning",
+  "number": "010",
+  "title": "Incremental build cache poisoning",
+  "category": "Build Systems And Compilers",
+  "category_slug": "software-engineering",
+  "spec": "A Makefile reuses stale generated headers after schema changes. Fix dependencies. Verifier performs clean build, mutation build, and output comparison.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

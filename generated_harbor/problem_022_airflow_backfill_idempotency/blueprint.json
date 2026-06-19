@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_022_airflow_backfill_idempotency",
+  "number": "022",
+  "title": "Airflow backfill idempotency",
+  "category": "Data Engineering",
+  "category_slug": "data-processing",
+  "spec": "DAG reruns duplicate downstream records when backfilled. Fix task boundaries and natural keys. Verifier runs two DAG intervals twice and checks row counts.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_088_constraint_programming_timeout",
+  "number": "088",
+  "title": "Constraint programming timeout",
+  "category": "Algorithmic And Formal Tasks",
+  "category_slug": "algorithms",
+  "spec": "Model uses weak constraints and times out on medium instances. Improve formulation. Verifier checks optimal result under time limit.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

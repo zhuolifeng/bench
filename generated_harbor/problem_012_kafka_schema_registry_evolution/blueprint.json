@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_012_kafka_schema_registry_evolution",
+  "number": "012",
+  "title": "Kafka schema registry evolution",
+  "category": "Distributed Services And DevOps",
+  "category_slug": "devops",
+  "spec": "Avro consumer rejects backward-compatible messages because namespace resolution is wrong. Verifier sends old and new schema events and checks normalized output.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

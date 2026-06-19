@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_015_docker_compose_startup_race",
+  "number": "015",
+  "title": "Docker Compose startup race",
+  "category": "Distributed Services And DevOps",
+  "category_slug": "devops",
+  "spec": "API starts before migrations and caches a failed connection forever. Fix health checks and retry logic. Verifier starts stack from scratch and calls endpoints.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

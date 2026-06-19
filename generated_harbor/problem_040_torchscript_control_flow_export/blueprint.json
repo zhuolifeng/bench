@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_040_torchscript_control_flow_export",
+  "number": "040",
+  "title": "TorchScript control-flow export",
+  "category": "Machine Learning And MLOps",
+  "category_slug": "machine-learning",
+  "spec": "Model tracing drops dynamic branch for rare input. Fix with scripting or refactor. Verifier compares eager and exported outputs.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

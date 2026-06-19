@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_045_graphql_resolver_authorization_hole",
+  "number": "045",
+  "title": "GraphQL resolver authorization hole",
+  "category": "Web And API Engineering",
+  "category_slug": "software-engineering",
+  "spec": "Nested resolver bypasses tenant filter. Fix context propagation. Verifier sends cross-tenant queries and expects denial.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

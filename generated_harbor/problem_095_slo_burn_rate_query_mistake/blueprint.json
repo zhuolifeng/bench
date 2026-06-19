@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_095_slo_burn_rate_query_mistake",
+  "number": "095",
+  "title": "SLO burn-rate query mistake",
+  "category": "Observability And Reliability",
+  "category_slug": "observability",
+  "spec": "PromQL query divides counters with mismatched labels. Verifier evaluates query on fixture TSDB data.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

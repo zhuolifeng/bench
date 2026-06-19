@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_086_dynamic_programming_off_by_one",
+  "number": "086",
+  "title": "Dynamic programming off-by-one",
+  "category": "Algorithmic And Formal Tasks",
+  "category_slug": "algorithms",
+  "spec": "Matrix-chain solver returns correct cost but invalid parenthesization. Verifier checks both cost and reconstruction.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

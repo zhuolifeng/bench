@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_070_policy_as_code_exception_scope",
+  "number": "070",
+  "title": "Policy-as-code exception scope",
+  "category": "Security, Compliance, And Forensics",
+  "category_slug": "security",
+  "spec": "OPA policy allows exception globally instead of one namespace. Verifier runs allowed and denied manifests.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

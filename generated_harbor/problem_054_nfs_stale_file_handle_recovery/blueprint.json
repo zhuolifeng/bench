@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_054_nfs_stale_file_handle_recovery",
+  "number": "054",
+  "title": "NFS stale file handle recovery",
+  "category": "Systems, Networking, And Storage",
+  "category_slug": "systems",
+  "spec": "File watcher crashes after server restart. Fix reopen logic. Verifier restarts NFS service and checks processed files.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

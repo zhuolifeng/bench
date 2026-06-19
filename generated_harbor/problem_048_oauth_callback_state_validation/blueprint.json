@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_048_oauth_callback_state_validation",
+  "number": "048",
+  "title": "OAuth callback state validation",
+  "category": "Web And API Engineering",
+  "category_slug": "software-engineering",
+  "spec": "App validates state before URL decoding, rejecting valid callbacks with special chars. Verifier runs callback cases and invalid attack cases.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_093_alert_deduplication_bug",
+  "number": "093",
+  "title": "Alert deduplication bug",
+  "category": "Observability And Reliability",
+  "category_slug": "observability",
+  "spec": "Alertmanager grouping key includes volatile annotation. Fix rules. Verifier replays alerts and checks notification count.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

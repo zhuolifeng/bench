@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_018_envoy_mtls_san_mismatch",
+  "number": "018",
+  "title": "Envoy mTLS SAN mismatch",
+  "category": "Distributed Services And DevOps",
+  "category_slug": "devops",
+  "spec": "Sidecar rejects valid service certs because SAN matching uses DNS instead of URI. Verifier starts client/server and checks TLS handshake logs.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_051_iptables_nat_rule_ordering",
+  "number": "051",
+  "title": "iptables NAT rule ordering",
+  "category": "Systems, Networking, And Storage",
+  "category_slug": "systems",
+  "spec": "Container egress works until VPN interface appears. Fix rule ordering and interface match. Verifier creates veth pairs and checks routing.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_020_consul_service_discovery_stale_cache",
+  "number": "020",
+  "title": "Consul service discovery stale cache",
+  "category": "Distributed Services And DevOps",
+  "category_slug": "devops",
+  "spec": "Client never invalidates cached endpoints after leader failover. Verifier kills one backend and checks recovery without restart.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

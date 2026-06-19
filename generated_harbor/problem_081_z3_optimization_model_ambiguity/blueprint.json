@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_081_z3_optimization_model_ambiguity",
+  "number": "081",
+  "title": "Z3 optimization model ambiguity",
+  "category": "Algorithmic And Formal Tasks",
+  "category_slug": "algorithms",
+  "spec": "Solver returns valid but non-minimal model due to missing objective priority. Verifier checks proof of optimal score.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

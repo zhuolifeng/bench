@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_083_tla_invariant_strengthening",
+  "number": "083",
+  "title": "TLA+ invariant strengthening",
+  "category": "Algorithmic And Formal Tasks",
+  "category_slug": "algorithms",
+  "spec": "Model passes safety but liveness counterexample remains. Fix spec and invariant. Verifier runs TLC with config.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

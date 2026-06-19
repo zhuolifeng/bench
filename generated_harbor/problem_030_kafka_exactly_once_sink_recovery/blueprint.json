@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_030_kafka_exactly_once_sink_recovery",
+  "number": "030",
+  "title": "Kafka exactly-once sink recovery",
+  "category": "Data Engineering",
+  "category_slug": "data-processing",
+  "spec": "Sink writes duplicate files after task restart because transaction IDs are unstable. Verifier injects failure and compares output manifests.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

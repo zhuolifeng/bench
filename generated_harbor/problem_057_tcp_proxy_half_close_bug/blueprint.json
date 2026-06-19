@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_057_tcp_proxy_half_close_bug",
+  "number": "057",
+  "title": "TCP proxy half-close bug",
+  "category": "Systems, Networking, And Storage",
+  "category_slug": "systems",
+  "spec": "Proxy drops response body when upstream half-closes. Verifier sends crafted socket sequence and checks bytes.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

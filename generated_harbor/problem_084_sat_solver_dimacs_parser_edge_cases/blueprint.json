@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_084_sat_solver_dimacs_parser_edge_cases",
+  "number": "084",
+  "title": "SAT solver DIMACS parser edge cases",
+  "category": "Algorithmic And Formal Tasks",
+  "category_slug": "algorithms",
+  "spec": "Parser mishandles comments after clauses. Verifier runs generated DIMACS cases and expected assignments.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

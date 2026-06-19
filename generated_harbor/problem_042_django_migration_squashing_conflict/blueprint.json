@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_042_django_migration_squashing_conflict",
+  "number": "042",
+  "title": "Django migration squashing conflict",
+  "category": "Web And API Engineering",
+  "category_slug": "software-engineering",
+  "spec": "Squashed migration misses a data migration dependency. Verifier migrates from zero and from previous release snapshot.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

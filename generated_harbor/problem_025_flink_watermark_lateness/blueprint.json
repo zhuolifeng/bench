@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_025_flink_watermark_lateness",
+  "number": "025",
+  "title": "Flink watermark lateness",
+  "category": "Data Engineering",
+  "category_slug": "data-processing",
+  "spec": "Windowed aggregation loses events arriving within allowed lateness due to event-time parsing bug. Verifier replays event log and checks final windows.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

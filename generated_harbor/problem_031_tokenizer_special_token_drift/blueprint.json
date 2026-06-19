@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_031_tokenizer_special_token_drift",
+  "number": "031",
+  "title": "Tokenizer special-token drift",
+  "category": "Machine Learning And MLOps",
+  "category_slug": "machine-learning",
+  "spec": "Fine-tuning script loads base tokenizer and corrupts label alignment. Fix tokenizer loading and config. Verifier checks encoded labels and a tiny training step.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

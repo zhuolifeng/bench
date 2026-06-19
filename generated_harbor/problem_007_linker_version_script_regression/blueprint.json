@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_007_linker_version_script_regression",
+  "number": "007",
+  "title": "Linker version script regression",
+  "category": "Build Systems And Compilers",
+  "category_slug": "software-engineering",
+  "spec": "A C library exports too many symbols and breaks Python bindings. Fix version script and build flags. Verifier checks `nm -D` and imports the binding.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

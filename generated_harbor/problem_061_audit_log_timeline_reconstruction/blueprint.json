@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_061_audit_log_timeline_reconstruction",
+  "number": "061",
+  "title": "Audit log timeline reconstruction",
+  "category": "Security, Compliance, And Forensics",
+  "category_slug": "security",
+  "spec": "Multiple rotated logs use mixed time zones and missing sequence numbers. Produce a normalized incident timeline. Verifier checks ordered JSON.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

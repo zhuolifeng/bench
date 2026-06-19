@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_037_mlflow_artifact_path_portability",
+  "number": "037",
+  "title": "MLflow artifact path portability",
+  "category": "Machine Learning And MLOps",
+  "category_slug": "machine-learning",
+  "spec": "Model registry stores absolute local paths, breaking reload in container. Verifier trains, registers, reloads in clean directory.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_028_pandas_timezone_normalization",
+  "number": "028",
+  "title": "Pandas timezone normalization",
+  "category": "Data Engineering",
+  "category_slug": "data-processing",
+  "spec": "Daily metrics are off around DST due to naive timestamps. Verifier checks boundary days in multiple time zones.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

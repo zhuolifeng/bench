@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_047_openapi_generated_client_drift",
+  "number": "047",
+  "title": "OpenAPI generated client drift",
+  "category": "Web And API Engineering",
+  "category_slug": "software-engineering",
+  "spec": "API changed nullable field semantics and generated client crashes. Fix schema or client wrapper. Verifier regenerates client and runs contract tests.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

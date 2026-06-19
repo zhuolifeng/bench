@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_003_rust_workspace_feature_leakage",
+  "number": "003",
+  "title": "Rust workspace feature leakage",
+  "category": "Build Systems And Compilers",
+  "category_slug": "software-engineering",
+  "spec": "One crate accidentally enables a default feature that changes serialization format. Fix workspace features without editing tests. Verifier runs `cargo test --workspace --all-features=false`.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

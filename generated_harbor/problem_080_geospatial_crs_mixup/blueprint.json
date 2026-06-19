@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_080_geospatial_crs_mixup",
+  "number": "080",
+  "title": "Geospatial CRS mixup",
+  "category": "Scientific And Numerical Computing",
+  "category_slug": "scientific-computing",
+  "spec": "Buffer distances computed in degrees instead of meters. Verifier checks projected area against expected bounds.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

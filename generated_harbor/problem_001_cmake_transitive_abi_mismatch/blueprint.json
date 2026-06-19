@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_001_cmake_transitive_abi_mismatch",
+  "number": "001",
+  "title": "CMake transitive ABI mismatch",
+  "category": "Build Systems And Compilers",
+  "category_slug": "software-engineering",
+  "spec": "A C++ service links two versions of a shared library through different subprojects. Fix target visibility and ABI flags. Verifier builds, runs unit tests, and checks `ldd` output.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

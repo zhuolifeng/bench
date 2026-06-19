@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_002_bazel_external_repository_pin_drift",
+  "number": "002",
+  "title": "Bazel external repository pin drift",
+  "category": "Build Systems And Compilers",
+  "category_slug": "software-engineering",
+  "spec": "A generated protobuf target fails only under sandboxed builds because a transitive rule version changed. Verifier runs `bazel test //...` with sandboxing.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

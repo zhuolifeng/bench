@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_064_secret_scanning_false_negative",
+  "number": "064",
+  "title": "Secret scanning false negative",
+  "category": "Security, Compliance, And Forensics",
+  "category_slug": "security",
+  "spec": "Scanner ignores multiline private keys in YAML blocks. Fix parser. Verifier scans fixtures and checks exact findings.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

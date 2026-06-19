@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_050_typescript_strict_mode_migration",
+  "number": "050",
+  "title": "TypeScript strict mode migration",
+  "category": "Web And API Engineering",
+  "category_slug": "software-engineering",
+  "spec": "Enabling `strictNullChecks` reveals real runtime null bug in config loader. Verifier runs `tsc --noEmit` and integration tests.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

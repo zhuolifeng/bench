@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_034_cuda_oom_gradient_accumulation",
+  "number": "034",
+  "title": "CUDA OOM gradient accumulation",
+  "category": "Machine Learning And MLOps",
+  "category_slug": "machine-learning",
+  "spec": "Training ignores accumulation when loss scaling is enabled. Fix loop semantics. Verifier checks peak memory and final weight delta.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

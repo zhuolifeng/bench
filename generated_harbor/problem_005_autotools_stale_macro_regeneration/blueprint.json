@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_005_autotools_stale_macro_regeneration",
+  "number": "005",
+  "title": "Autotools stale macro regeneration",
+  "category": "Build Systems And Compilers",
+  "category_slug": "software-engineering",
+  "spec": "`configure` succeeds locally but generated Makefiles omit a required library. Regenerate and patch macros correctly. Verifier runs `autoreconf`, `make check`, and an integration binary.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_065_saml_metadata_clock_skew",
+  "number": "065",
+  "title": "SAML metadata clock skew",
+  "category": "Security, Compliance, And Forensics",
+  "category_slug": "security",
+  "spec": "SP rejects valid assertions near boundary due to local timezone parsing. Verifier runs fixed-time tests.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

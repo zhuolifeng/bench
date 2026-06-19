@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_100_log_sampling_correctness",
+  "number": "100",
+  "title": "Log sampling correctness",
+  "category": "Observability And Reliability",
+  "category_slug": "observability",
+  "spec": "Error logs are sampled like info logs, hiding rare failures. Verifier generates mixed logs and checks sampling policy.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

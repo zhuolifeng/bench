@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_063_jwt_key_rotation_compatibility",
+  "number": "063",
+  "title": "JWT key rotation compatibility",
+  "category": "Security, Compliance, And Forensics",
+  "category_slug": "security",
+  "spec": "Service rejects tokens signed by previous key during grace period. Fix JWKS cache and key selection. Verifier validates old/new tokens.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

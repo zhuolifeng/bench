@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_085_graph_algorithm_memory_blowup",
+  "number": "085",
+  "title": "Graph algorithm memory blowup",
+  "category": "Algorithmic And Formal Tasks",
+  "category_slug": "algorithms",
+  "spec": "Shortest-path implementation stores all paths instead of parents. Verifier runs large graph within memory limit.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_076_blas_thread_oversubscription",
+  "number": "076",
+  "title": "BLAS thread oversubscription",
+  "category": "Scientific And Numerical Computing",
+  "category_slug": "scientific-computing",
+  "spec": "Benchmark is slower because nested multiprocessing and BLAS threads conflict. Verifier checks runtime threshold and env settings.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

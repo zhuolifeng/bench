@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_041_fastapi_dependency_override_leak",
+  "number": "041",
+  "title": "FastAPI dependency override leak",
+  "category": "Web And API Engineering",
+  "category_slug": "software-engineering",
+  "spec": "Tests pass individually but fail together because dependency overrides persist. Fix lifecycle cleanup. Verifier runs randomized test order.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_094_structured_logging_regression",
+  "number": "094",
+  "title": "Structured logging regression",
+  "category": "Observability And Reliability",
+  "category_slug": "observability",
+  "spec": "JSON logs become invalid when exception messages contain newlines. Verifier parses every log line as JSON.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

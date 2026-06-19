@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_039_dataloader_nondeterministic_sharding",
+  "number": "039",
+  "title": "DataLoader nondeterministic sharding",
+  "category": "Machine Learning And MLOps",
+  "category_slug": "machine-learning",
+  "spec": "Distributed workers repeat samples after resume. Verifier runs two-worker epoch before and after checkpoint.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

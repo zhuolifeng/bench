@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_071_numpy_memory_layout_bug",
+  "number": "071",
+  "title": "NumPy memory layout bug",
+  "category": "Scientific And Numerical Computing",
+  "category_slug": "scientific-computing",
+  "spec": "C extension assumes C-contiguous arrays and corrupts Fortran-order inputs. Verifier runs shape/layout cases under valgrind or assertions.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

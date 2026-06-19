@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_068_apache_log_anomaly_triage",
+  "number": "068",
+  "title": "Apache log anomaly triage",
+  "category": "Security, Compliance, And Forensics",
+  "category_slug": "security",
+  "spec": "Identify compromised endpoint from mixed access and error logs, then write structured report. Verifier validates report fields and evidence IDs.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

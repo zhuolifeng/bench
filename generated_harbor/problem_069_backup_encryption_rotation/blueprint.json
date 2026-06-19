@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_069_backup_encryption_rotation",
+  "number": "069",
+  "title": "Backup encryption rotation",
+  "category": "Security, Compliance, And Forensics",
+  "category_slug": "security",
+  "spec": "Restore fails for archives encrypted with previous key version. Fix key lookup. Verifier restores old and new archives.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

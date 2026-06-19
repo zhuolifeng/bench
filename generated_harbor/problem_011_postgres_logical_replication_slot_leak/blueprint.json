@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_011_postgres_logical_replication_slot_leak",
+  "number": "011",
+  "title": "Postgres logical replication slot leak",
+  "category": "Distributed Services And DevOps",
+  "category_slug": "devops",
+  "spec": "A service never advances replication acknowledgments after reconnect. Fix client state handling. Verifier runs producer, restarts consumer, and checks no duplicate rows.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

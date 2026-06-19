@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_027_bigquery_repeated_field_migration",
+  "number": "027",
+  "title": "BigQuery repeated field migration",
+  "category": "Data Engineering",
+  "category_slug": "data-processing",
+  "spec": "SQL migration changes array order and breaks downstream consumers. Verifier runs local SQL emulator or DuckDB equivalent and checks deterministic JSON.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

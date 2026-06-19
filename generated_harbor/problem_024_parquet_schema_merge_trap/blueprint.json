@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_024_parquet_schema_merge_trap",
+  "number": "024",
+  "title": "Parquet schema merge trap",
+  "category": "Data Engineering",
+  "category_slug": "data-processing",
+  "spec": "Reader silently converts decimals to floats when files have mixed schema metadata. Verifier checks exact decimal sums and schema types.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}

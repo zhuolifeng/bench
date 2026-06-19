@@ -1,0 +1,11 @@
+{
+  "task_id": "problem_091_prometheus_cardinality_explosion",
+  "number": "091",
+  "title": "Prometheus cardinality explosion",
+  "category": "Observability And Reliability",
+  "category_slug": "observability",
+  "spec": "Metrics include user IDs as labels and overload query. Fix instrumentation. Verifier checks scraped label sets.",
+  "target_teacher_pass_at_1": "70-85%",
+  "target_qwen_pass_at_1": "35-55%",
+  "status": "skeleton"
+}
