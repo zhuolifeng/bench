@@ -73,7 +73,7 @@ class BashAgent(BaseAgent):
         self._total_output_tokens = 0
 
         self.client = OpenAI(
-            api_key="EMPTY",
+            api_key=os.getenv("MODEL_API_KEY", "EMPTY"),
             base_url=self.model_endpoint
         )
 
